@@ -287,8 +287,20 @@ Supabase ref: `fahqjwnwoznaerrwgdmc` · WhatsApp real: 6674-3012
       contraseña quedó en el historial público de git.
 - [x] **Páginas legales**: `terminos.html` y `privacidad.html` (enlazadas en el footer). ✅
 - [x] **SEO + Open Graph**: meta tags + Twitter card + canonical + theme-color en index. ✅
-- [x] **Dominio + hosting (30 jul 2026)**: publicado en **Cloudflare Pages** conectado al repo (cada push actualiza el sitio solo) y con el dominio propio **https://carseatclinic.com.pa** activo y con HTTPS. Falta decidir si se agrega también `www.` (mismo proceso, 1 minuto).
-- [ ] **Correo con dominio**: Cloudflare Email Routing (recibir) + Zoho/Google Workspace (enviar).
+- [x] **Dominio + hosting (30 jul 2026)**: publicado en **Cloudflare Pages** conectado al repo (cada push actualiza el sitio solo) y con el dominio propio **https://carseatclinic.com.pa** activo y con HTTPS. `www.` también resuelve al mismo sitio.
+- [x] **Correo con dominio (11 sep 2026)**: resuelto con **Zoho Mail** (plan Mail
+      Lite, renueva 31/07/2027), no con Cloudflare Email Routing. El DNS del
+      dominio vive en Cloudflare y ya tiene todo publicado: MX a Zoho
+      (`mx`, `mx2`, `mx3`), SPF (`include:zohomail.com`), DKIM (selector
+      `zmail`) y DMARC (`p=none`, reportes a `gerencia@`). Buzones creados:
+      **gerencia@** (superadministradora, Emeline), **info@** —la que publica el
+      sitio—, **servicios@**, **ventas@** y **contabilidad@**.
+      El **nombre del remitente** de `gerencia@` decía "Luis Lasso" (quedó así de
+      cuando se creó la cuenta): se corrigió a **Car Seat Clinic Center** en Zoho
+      Mail → Configuración → Enviar correo como → Nombre para mostrar. Ese nombre
+      NO se toca desde el código ni desde la consola de admin: es un ajuste de
+      cada buzón. Si algún día se envía desde `info@`, `ventas@`, `servicios@` o
+      `contabilidad@`, hay que revisarles el mismo campo.
 - [ ] **Analítica** (Google Analytics o Meta Pixel).
 
 ## ⬜ MEJORAS opcionales (cuando haya tiempo)

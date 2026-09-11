@@ -29,8 +29,9 @@ o Tilopay (Tilopay cubre BAC + Yappy). Hoy el flujo activo es cotización por Wh
 
 **Hosting/dominio (plan):** mover de GitHub Pages a **Cloudflare Pages** (gratis,
 conectado al repo) + dominio en **Cloudflare Registrar**. Las rutas de imágenes
-son relativas para que el cambio de dominio no rompa nada. Correo con dominio:
-Cloudflare Email Routing (recibir, gratis) + Zoho/Google Workspace (enviar).
+son relativas para que el cambio de dominio no rompa nada. Correo con dominio: **hecho con Zoho Mail**
+(MX/SPF/DKIM/DMARC en Cloudflare DNS; buzones `gerencia@`, `info@`, `servicios@`,
+`ventas@`, `contabilidad@`). Ver ESTADO.md.
 
 ## 📂 Estructura
 
