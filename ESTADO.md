@@ -287,6 +287,13 @@ Supabase ref: `fahqjwnwoznaerrwgdmc` · WhatsApp real: 6674-3012
       contraseña quedó en el historial público de git.
 - [x] **Páginas legales**: `terminos.html` y `privacidad.html` (enlazadas en el footer). ✅
 - [x] **SEO + Open Graph**: meta tags + Twitter card + canonical + theme-color en index. ✅
+- [x] **Aviso de Search Console "Bloqueada por robots.txt" (14 dic 2026)**: era el
+      panel `/admin`, que estaba bloqueado en `robots.txt` y enlazado (oculto) desde
+      todas las páginas. Se quitó el bloqueo y el panel ahora lleva `noindex`
+      (etiqueta en `admin.html` + cabecera `X-Robots-Tag` en `_headers`). Google
+      puede entrar pero no lo muestra. En Search Console puede pasar a decir
+      "Excluida por la etiqueta noindex": eso es lo correcto, no es un error.
+      ⚠️ No volver a poner `Disallow: /admin` en robots.txt: Google dejaría de ver el noindex.
 - [x] **Dominio + hosting (30 jul 2026)**: publicado en **Cloudflare Pages** conectado al repo (cada push actualiza el sitio solo) y con el dominio propio **https://carseatclinic.com.pa** activo y con HTTPS. `www.` también resuelve al mismo sitio.
 - [x] **Correo con dominio (11 sep 2026)**: resuelto con **Zoho Mail** (plan Mail
       Lite, renueva 31/07/2027), no con Cloudflare Email Routing. El DNS del

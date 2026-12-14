@@ -1,0 +1,9 @@
+# Cloudflare Pages lee este archivo para poner cabeceras por ruta.
+#
+# El panel de administración no debe salir en Google. Esta cabecera se lo
+# dice aunque el robot no lea el HTML (refuerza la etiqueta noindex de
+# admin.html). No toca ninguna otra página.
+/admin
+  X-Robots-Tag: noindex, nofollow
+/admin.html
+  X-Robots-Tag: noindex, nofollow

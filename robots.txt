@@ -1,10 +1,13 @@
 # Car Seat Clinic Center — Panamá
-# Todo el contenido público es rastreable. Solo se cierra el panel de
-# administración, que no es contenido y no debe salir en Google.
+# Todo el contenido público es rastreable.
+#
+# El panel de administración (/admin) NO se bloquea aquí a propósito: si se
+# bloquea, Google no puede leer la página, no ve que no debe mostrarla y
+# manda el aviso "Bloqueada por robots.txt" a Search Console. En vez de eso,
+# el panel lleva la etiqueta "noindex" (en admin.html y en _headers): Google
+# entra, lee que no debe salir en los resultados y no lo muestra nunca.
 
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /admin.html
 
 Sitemap: https://carseatclinic.com.pa/sitemap.xml
